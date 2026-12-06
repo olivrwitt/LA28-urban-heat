@@ -7,7 +7,7 @@ Code and analysis written by Oliver Witt.
 Work produced for an assignment written by Carmen Galaz García.
 
 ### About
-This repository contains code, data, and outputs necessary for assessing and mapping the relative heat of LA2028 Olympic Facilities.  Using Landsat surface temperature data, we aimed to assess which LA28 facilities are in locations that are significantly hotter or cooler than the average temperature of the Los Angeles urban area.?
+This repository contains code, data, and outputs necessary for assessing and mapping the relative heat of LA2028 Olympic Facilities.  Using Landsat surface temperature data, we aimed to assess which LA28 facilities are in locations that are significantly hotter or cooler than the average temperature of the Los Angeles urban area.
 
 ### Repository Structure
 Data is housed in the "data" folder.  `la28.ipynb` contains all code and outputs for this project.
