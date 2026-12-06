@@ -1,11 +1,32 @@
 # Assessing Urban Heat Around LA2028 Olympic Facilities
-Final project for EDS220
+Final project for EDS220: Working with Environmental Data
+
+### Authors
+Code and analysis written by Oliver Witt.
+
+Work produced for an assignment written by Carmen Galaz García.
 
 ### About
-A brief explanation of the repository’s purpose. Paragraphs or a bulleted list are both acceptable options. You may include an image or logo that represents the project.
+This repository contains code, data, and outputs necessary for assessing and mapping the relative heat of LA2028 Olympic Facilities.  Using Landsat surface temperature data, we aimed to assess which LA28 facilities are in locations that are significantly hotter or cooler than the average temperature of the Los Angeles urban area.?
+
 ### Repository Structure
-A concise description of what’s housed in the repository. This includes information about the repository structure or file organization.
+Data is housed in the "data" folder.  `la28.ipynb` contains all code and outputs for this project.
+
 ### Data
-Details regarding data access. Any necessary information on where data lives (e.g. is it housed in the repo, on a server, in a library / package etc.) and how to access it in order to run the code.
+Data is housed in the "data" folder in the repository.
+
+Data consists of Landsat Collection 2 Level-2 satellite surface temperature data 
+(U.S. Geological Survey. (n.d.). Landsat Collection 2 Level-2 [Data set]. Microsoft Planetary Computer. https://planetarycomputer.microsoft.com/dataset/landsat-c2-l2), a list of all pre-existing land-based facilities that will be used for the 2028 Los Angeles Olympics, and the Los Angeles urban area TIGER census area shape files (U.S. Census Bureau. (2026). TIGER/Line shapefiles: Urban areas [Data set]. https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.2026.html).
+
 ### References
-In an appropriate, consistent format, including links, provide a reference to the course and any other sources that supported the development of the repository. Include formal references to the datasets. You can use the APA style to cite data sources as outlined here.
+Landsat Collection 2 Level-2 surface temperature:
+
+U.S. Geological Survey. (n.d.). Landsat Collection 2 Level-2 [Data set]. Microsoft Planetary Computer. https://planetarycomputer.microsoft.com/dataset/landsat-c2-l2
+
+Los Angeles urban area:
+
+U.S. Census Bureau. (2026). TIGER/Line shapefiles: Urban areas [Data set]. https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.2026.html
+
+The course:
+
+Galaz García, C. (2026). EDS 220 - Working with Environmental Datasets [Course website]. Bren School of Environmental Science & Management, University of California, Santa Barbara. https://meds-eds-220.github.io/MEDS-eds-220-course/
