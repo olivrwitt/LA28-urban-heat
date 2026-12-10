@@ -13,10 +13,12 @@ This repository contains code, data, and outputs necessary for assessing and map
 Data is housed in the "data" folder.  `la28.ipynb` contains all code and outputs for this project.
 
 ### Data
-Data is housed in the "data" folder in the repository.
+Satellite surface temperature data comes from Landsat Collection 2 Level-2 satellite surface data 
+(U.S. Geological Survey. (n.d.). Landsat Collection 2 Level-2 [Data set]. Microsoft Planetary Computer. https://planetarycomputer.microsoft.com/dataset/landsat-c2-l2).  This data can be downloaded [here](https://planetarycomputer.microsoft.com/dataset/landsat-c2-l2).
 
-Data consists of Landsat Collection 2 Level-2 satellite surface temperature data 
-(U.S. Geological Survey. (n.d.). Landsat Collection 2 Level-2 [Data set]. Microsoft Planetary Computer. https://planetarycomputer.microsoft.com/dataset/landsat-c2-l2), a list of all pre-existing land-based facilities that will be used for the 2028 Los Angeles Olympics, and the Los Angeles urban area TIGER census area shape files (U.S. Census Bureau. (2026). TIGER/Line shapefiles: Urban areas [Data set]. https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.2026.html).
+The data for this project also includes a list (CSV file) of all pre-existing land-based facilities that will be used for the 2028 Los Angeles Olympics, which can be found [here](https://drive.google.com/drive/folders/1USqhiMLyN8GE05B8WJmHabviJGnmAsLP).
+
+The Los Angeles urban area polygons come from TIGER census area shape files (U.S. Census Bureau. (2026). TIGER/Line shapefiles: Urban areas [Data set]. https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.2026.html).  This data can be downloaded [here](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.2026.html#form-dropdown-790442341)
 
 ### References
 Landsat Collection 2 Level-2 surface temperature:
